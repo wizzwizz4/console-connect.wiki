@@ -2,5 +2,5 @@ Welcome to console-connect! This project is a JavaScript library to allow use of
 
 **Contents:**  
 [[About the library|About]]  
-[[Using the library|Use]]  
+[[Using the library|Implementation]]   
 [[Improving the library|Development]]  
